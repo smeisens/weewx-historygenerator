@@ -13,9 +13,7 @@ Basiert auf `bin/user/historygenerator.py` aus dem Skin [fuzzy-archer](https://g
 
 WeeWX 5
 ```
-weectl extension install https://github.com/smeisens/weewx-historygenerator/archive/master.zip
-``` 
-oder direkt aus dem Ordner
+weectl extension install https://github.com/smeisens/weewx-historygenerator/archive/HEAD.zip
 ``` 
 weectl extension install /pfad/zu/weewx-historygenerator
 ```
