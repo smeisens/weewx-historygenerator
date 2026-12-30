@@ -48,7 +48,7 @@ try:
 except ImportError:
     from weeutil.config import accumulateLeaves
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 log = logging.getLogger(__name__)
 
